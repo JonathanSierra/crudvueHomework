@@ -25,19 +25,61 @@ export default {
                     id: 1,
                     nombre: "NORUEGA",
                     url: "paisaje-1.png",
-                    habitantes: 9567890
+                    habitantes: 5421241
                 },
                 {
                     id: 2,
                     nombre: "DINAMARCA",
                     url: "paisaje-2.jpg",
-                    habitantes: 11567890
+                    habitantes: 5831404
                 },
                 {
                     id: 3,
-                    nombre: "CANADA",
+                    nombre: "ITALIA",
                     url: "paisaje-3.jpg",
-                    habitantes: 16590890
+                    habitantes: 81446439
+                },
+                {
+                    id: 4,
+                    nombre: "CHILE",
+                    url: "imagen.jpeg",
+                    habitantes: 1916209
+                },
+                {
+                    id: 5,
+                    nombre: "PERU",
+                    url: "imagen2.jpeg",
+                    habitantes: 30449500
+                },
+                {
+                    id: 6,
+                    nombre: "MEXICO",
+                    url: "imagen3.jpeg",
+                    habitantes: 12932753
+                },
+                {
+                    id: 7,
+                    nombre: "FRANCIA",
+                    url: "imagen4.jpeg",
+                    habitantes: 6848156
+                },
+                {
+                    id: 8,
+                    nombre: "ARGENTINA",
+                    url: "imagen5.jpeg",
+                    habitantes: 1620000
+                },
+                {
+                    id: 9,
+                    nombre: "ESTADOS UNIDOS",
+                    url: "imagen6.jpeg",
+                    habitantes: 33893745
+                },
+                {
+                    id: 10,
+                    nombre: "COLOMBIA",
+                    url: "imagen7.jpeg",
+                    habitantes: 22874024
                 },
             ]
         }
@@ -66,8 +108,10 @@ export default {
 }
 
 .contenedor {
-    display: flex;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
     flex-direction: row;
+    justify-content: center;
     gap: 1rem;
     height: 300px;
 }
